@@ -1,3 +1,5 @@
+# Swit MCP Server
+
 ```
   ░██████╗░██╗░░░░░░░██╗██╗████████╗  ███╗░░░███╗░█████╗░██████╗░
   ██╔════╝░██║░░██╗░░██║██║╚══██╔══╝  ████╗░████║██╔══██╗██╔══██╗
@@ -10,6 +12,10 @@
 <div align="center">
   <strong>🟦 Swit MCP( Model Context Protocol ) Server 🟧</strong>
 </div>
+
+<a href="https://glama.ai/mcp/servers/@TykanN/swit-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@TykanN/swit-mcp/badge" alt="Swit Server MCP server" />
+</a>
 
 ## 🚀 설정 가이드
 
